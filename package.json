@@ -1,0 +1,18 @@
+{
+  "name": "supermarket-price-scraper",
+  "version": "1.0.0",
+  "description": "Scraper de precios de supermercados argentinos (Carrefour, Disco, Jumbo, Vea) con exportación a Excel y CSV.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/index.js --query \"leche\" --stores carrefour,disco,jumbo,vea --max 50"
+  },
+  "keywords": ["web-scraping", "scraper", "vtex", "precios", "supermercados", "argentina", "exceljs", "nodejs"],
+  "author": "Nicolás Gustavo Villarreal",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
